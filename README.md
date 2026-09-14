@@ -176,5 +176,5 @@ The Vite dev server starts on `http://localhost:3000` and proxies `/api` request
 | `devops` | Full DevSecOps — Docker, Kubernetes (EKS), Terraform, CI/CD pipeline, security scanning |
 
 ---
-
+## project by vasu
 Built with 💜 by the Jerney team. No cap, this blog platform hits different. 🛤️
